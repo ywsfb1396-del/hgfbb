@@ -1,0 +1,1755 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/*//////////////////////////////////////////////////////////////////////////////*/
+.faq .ul1{
+    padding-left: 60px;
+}
+.faq .ul1 li{
+    display: inline-block;
+    list-style-type: none;
+    width: 100px;
+    padding: 5px;
+    position: relative;
+    margin: 15px 2px;
+}
+.faq .ul1 li a{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: black;
+}
+.faq .ul1 li::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid brown;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaley(0);
+    transition: 2s;
+}
+.faq .ul1 li:hover::after{
+    transform: scaleY(1);
+}
+.faq .ul2{
+    padding-left: 750px;
+    margin-top: -40px;
+}
+.faq .ul2 li{
+    display: inline-block;
+    list-style-type: none;
+    width: 100px;
+    padding: 5px;
+    position: relative;
+    margin: 0px 2px;
+}
+.faq .ul2 li a{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: black;
+}
+.faq .ul2 li::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid brown;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaley(0);
+    transition: 2s;
+}
+.faq .ul2 li:hover::after{
+    transform: scaleY(1);
+}
+/*///////////////////////////////////////////////////////////////////////*/
+.faq2 .i1{
+    padding-left: 1000px;
+    margin-top: -35px;
+    width: 50px;
+    position: relative;
+}
+.i1:hover{
+    color: red;
+}
+.faq2 .i1::after{
+    content: "";
+    position: absolute;
+    margin-left: 992px;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 100%;
+    border: 2px solid brown;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaley(0);
+    transition: 2s;
+}
+.faq2 .i1:hover::after{
+    transform: scaley(1);
+}
+/*//////////////////////////////////////////////////////////*/
+.faq3 .i2{
+    padding-left: 1040px;
+    margin-top: -35px;
+}
+.faq3 .i2:hover{
+    color: red;
+}
+.faq3 .i2::after{
+    content: "";
+    position: absolute;
+    margin-left: 1030px;
+    top: 0;
+    left: 0;
+    margin-top: 28px;
+    width: 30px;
+    height: 20px;
+    border: 2px solid brown;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaley(0);
+    transition: 2s;
+}
+.faq3 .i2:hover::after{
+    transform: scaley(1);
+}
+/*/////////////////////////////////////////////////////////////////*/
+.faq4 .i3{
+    margin-left: 1080px;
+    margin-top: -35px;
+    position: relative;
+}    
+.faq4 .i3:hover{
+    color: red;
+}
+.faq4 .i3::after{
+    content: "";
+    position: absolute;
+    margin-left: -10px;
+    margin-right: 100px;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 20px;
+    border: 2px solid brown;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaleY(0);
+    transition: 2s;
+}
+.faq4 .i3:hover::after{
+    transform: scaleY(1);
+}
+/*////////////////////////////////////////////////////////////////*/
+.faq5 .i4{
+    margin-left: 1120px;
+    margin-top: -35px;
+    position: relative;
+}
+.faq5 .i4:hover{
+    color: red;
+}
+.faq5 .i4::after{
+    content: "";
+    position: absolute;
+    margin-left: -10px;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 20px;
+    border: 2px solid brown;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaleY(0);
+    transition: 2s;
+}
+.faq5 .i4:hover::after{
+    transform: scaleY(1);
+}
+/*/////////////////////////////////////////////////////*/
+.faq6 .i5{
+    margin-left: 1160px;
+    margin-top: -35;
+    position: relative;
+}
+.faq6 .i5:hover{
+    color: red;
+}
+.faq6 .i5::after{
+    content: "";
+    position: absolute;
+    margin-left: -10px;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 20px;
+    border: 2px solid brown;
+    border-top: transparent;
+    border-bottom: transparent;
+    transform: scaleY(0);
+    transition: 2s;
+}
+.faq6 .i5:hover::after{
+    transform: scaleY(1);
+}
+/*///////////////////////////////////////////////////////////////////*/
+.shop1{
+    width: 50px;
+    height: 50px;
+    border: 3px solid red;
+    border-radius: 50%;
+    background-color: red;
+    margin-left: 100px;
+    margin-top: 20px;
+    text-align: center;
+}
+.shop1 .i1{
+    color: white;
+    padding-top: 7px;
+    font-size: 35px;
+}
+.shop2 .h1{
+    padding-left: 150px;
+    margin-top: -40px;
+}
+.shop2 .h2{
+    padding-left: 230px;
+    margin-top: -28px;
+    font-weight: lighter;
+    color: rgba(0, 0, 0, 0.603);
+}
+/*///////////////////////////////////////////////////////*/
+.shop3 .ul1{
+    margin-left: 400px;
+    margin-top: -20px;
+}
+.shop3 .ul1 li{
+    display: inline-block;
+    list-style-type: none;
+    margin-left: 30px;
+    position: relative;
+}
+.shop3 .ul1 li a{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: black;
+}
+.shop3 .ul1 li a:hover{
+    color: red;
+}
+.shop3 .ul1 li::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 53px;
+    height: 30px;
+    border: 2px solid brown;
+    transform: scaleY(0);
+    transition: 2s;
+    border-bottom: transparent;
+    border-top: transparent;
+    margin-left: -5px;
+    margin-top: -5px;
+}
+.shop3 .ul1 li:hover::after{
+    transform: scaleY(1);
+}
+.shop3 .ul1 li::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-left: -5px;
+    margin-top: -5px;
+    width: 56px;
+    height: 28px;
+    border: 2px solid brown;
+    transform: scalex(0);
+    transition: 2s;
+    border-left: transparent;
+    border-right: transparent;
+}
+.shop3 .ul1 li:hover::before{
+    transform: scalex(1);
+}
+/*/////////////////////////////////////////////*/
+.shop3 .ul2{
+    margin-left: 650px;
+    margin-top: -18px;
+}
+.shop3 .ul2 li{
+    display: inline-block;
+    list-style-type: none;
+    position: relative;
+}
+.shop3 .ul2 li a{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: black;
+}
+.shop3 .ul2 li a:hover{
+    color: red;
+}
+.shop3 .ul2 li::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 110px;
+    height: 30px;
+    border: 2px solid brown;
+    transform: scaleY(0);
+    transition: 2s;
+    border-bottom: transparent;
+    border-top: transparent;
+    margin-left: -5px;
+    margin-top: -5px;
+}
+.shop3 .ul2 li:hover::after{
+    transform: scaleY(1);
+}
+.shop3 .ul2 li::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-left: -5px;
+    margin-top: -5px;
+    width: 113px;
+    height: 28px;
+    border: 2px solid brown;
+    transform: scalex(0);
+    transition: 2s;
+    border-left: transparent;
+    border-right: transparent;
+}
+.shop3 .ul2 li:hover::before{
+    transform: scalex(1);
+}
+/*/////////////////////////////////////////////////*/
+.shop3 .ul3{
+    margin-left: 670px;
+    margin-top: -18px;
+}
+.shop3 .ul3 li{
+    display: inline-block;
+    list-style-type: none;
+    position: relative;
+}
+.shop3 .ul3 li a{
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    color: black;
+}
+.shop3 .ul3 li a:hover{
+    color: red;
+}
+.shop3 .ul3 li::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 53px;
+    height: 30px;
+    border: 2px solid brown;
+    transform: scaleY(0);
+    transition: 2s;
+    border-bottom: transparent;
+    border-top: transparent;
+    margin-top: -5px;
+    margin-left: 170px;
+}
+.shop3 .ul3 li:hover::after{
+    transform: scaleY(1);
+}
+.shop3 .ul3 li::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: -5px;
+    width: 56px;
+    height: 28px;
+    border: 2px solid brown;
+    transform: scalex(0);
+    transition: 2s;
+    border-left: transparent;
+    border-right: transparent;
+    margin-left: 170px;
+}
+.shop3 .ul3 li:hover::before{
+    transform: scalex(1);
+} 
+.shop3 .ul3 li .shop3-ul3{
+    width: 350px;
+    height: 200px;
+    border: 3px solid rgba(0, 0, 0, 0.151);
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-left: 50px;
+    position: relative;
+    opacity: 0;
+}
+.shop3 .ul3 li .shop3-ul3:hover{
+    opacity: 1;
+}
+.shop3-ul3 .h1{
+    padding-top: 5px;
+    padding-left: 5px;
+    color: rgba(27, 25, 25, 0.623);
+}
+.shop3-ul3 .line1{
+    width: 50px;
+    border: 1px dashed black;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.shop3-ul3 .p1 , .shop3-ul3 .p2 , .shop3-ul3 .p3 , .shop3-ul3 .p4{
+    margin-top: 10px;
+    margin-left: 10px;
+    font-size: 20px;
+}
+.shop3-ul3 .p1:hover , .shop3-ul3 .p2:hover , .shop3-ul3 .p3:hover , .shop3-ul3 .p4:hover{
+    color: red;
+}
+.shop3-ul3 .h2{
+    margin-left: 280px;
+    margin-top: -155px;
+    color: rgba(27, 25, 25, 0.623);
+}
+.shop3-ul3 .line2{
+    width: 50px;
+    border: 1px dashed black;
+    margin-top: 5px;
+    margin-left: 280px;
+}
+.shop3-ul3 .p5 , .shop3-ul3 .p6{
+    margin-left: 230px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+.shop3-ul3 .p5:hover , .shop3-ul3 .p6:hover{
+    color: red;
+}
+.shop4 .i3{
+    margin-left: 1140px;
+    margin-top: -220px;
+    font-size: 20px;
+}
+.shop4 .i3:hover{
+    color: red;
+}
+.shop5 .i4{
+    margin-top: -220px;
+    margin-left: 1180px;
+    font-size: 25px;
+}
+.shop5 .i4:hover{
+    color: red;
+}
+.shop6 .i5{
+    margin-top: -220px;
+    margin-left: 1205px;
+    font-size: 20px;
+}
+.shop6 .i5:hover{
+    color: red;
+}
+/*//////////////////////////////////////////////////////*/
+.offer{
+    width: 100%;
+    height: 30px;
+    background-color: black;
+}
+.offer .p1{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    word-spacing: 5px;
+}
+.offer .p2{
+    color: rgb(170, 170, 56);
+    margin-left: 960px;
+    font-size: 20px;
+    margin-top: -23px;
+    word-spacing: 5px;
+    text-decoration: underline;
+}
+.offer .p2:hover{
+    letter-spacing: 5px;
+}
+.style1 .img{
+    width: 100%;
+    height: 650px;
+    background-image: url(../img/555555.png);
+    background-repeat: no-repeat;
+    background-position-x: 500px;
+    margin-top: 50px;
+}
+.style1 h3{
+    color: red;
+    margin-left: 300px;
+    font-size: 25px;
+    margin-top: -500px;
+}
+.style1 h2{
+    font-size: 40px;
+    margin-left: 230px;
+    margin-top: 50px;
+    box-shadow: none;
+}
+.style1 p{
+    width: 280px;
+    margin-left: 250px;
+    margin-top: 30px;
+    color: gray;
+}
+.style1 button{
+    width: 100px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    margin-left: 300px;
+    margin-top: 100px;
+}
+.style1 button:hover{
+    color: black;
+    border: 1px solid black;
+    background-color: white;
+}
+/*/////////////////////////////////////////////////////////////////////////*/
+.parent-men{
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    margin-top: 300px;
+    justify-content: space-evenly;
+}
+.item1-men{
+    width: 300px;
+    height: 400px;
+    overflow: hidden;
+}
+.item1-men img{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: block;
+}
+.item1-men img:hover{
+    transform: scale(1.2);
+}
+.item1-men h2{
+    color: white;
+    position: absolute;
+    margin-top: -80px;
+    margin-left: 60px;
+}
+.item1-men p{
+    position: absolute;
+    color: rgb(235, 235, 33);
+    margin-top: -50px;
+    margin-left: 80px;
+    font-size: 19px;
+    text-decoration: underline;
+    
+}
+.item1-men p:hover{
+    color: blue;
+}
+.item2-men{
+    width: 300px;
+    height: 400px;
+    overflow: hidden;
+}
+.item2-men img{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.item2-men img:hover{
+    transform: scale(1.1);
+}
+.item2-men h2{
+    position: absolute;
+    color: white;
+    margin-top: -85px;
+    margin-left: 60px;
+} 
+.item2-men p{
+    position: absolute;
+    color: rgb(235, 235, 33);
+    margin-top: -50px;
+    margin-left: 100px;
+    font-size: 19px;
+    text-decoration: underline;   
+}
+.item2-men p:hover{
+    color: blue;
+}
+.item3-men{
+    width: 300px;
+    height: 400px;
+    overflow: hidden;
+}
+.item3-men img{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.item3-men img:hover{
+    transform: scale(1.1);
+}
+.item3-men h2{
+    position: absolute;
+    color: white;
+    margin-top: -85px;
+    margin-left: 65px;
+} 
+.item3-men p{
+    position: absolute;
+    color: rgb(235, 235, 33);
+    margin-top: -50px;
+    margin-left: 100px;
+    font-size: 19px;
+    text-decoration: underline;   
+}
+.item3-men p:hover{
+    color: blue;
+}
+/*/////////////////////////////////////////////////////////////*/
+.week h1{
+    margin-top: 150px;
+    margin-left: 150px;
+}
+.week .h1{
+    margin-left: 900px;
+    margin-top: -30px;
+}
+.week .h2{
+    margin-left: 1000px;
+    margin-top: -25px;
+    color: red;
+}
+.week .h3{
+    margin-left: 1120px;
+    margin-top: -25px;
+}
+.week .h4{
+    margin-left: 1200px;
+    margin-top: -25px;
+}
+.week-line1{
+    width: 1130px;
+    margin-top: 20px;
+    margin-left: 150px;
+    border: 1px solid black;
+}
+.week-line2{
+    width: 75px;
+    border: 3px solid red;
+    margin-left: 1000px;
+    margin-top: -8px;
+}
+/*///////////////////////////////////////////////////////////*/
+.week-parent1{
+    display: flex;
+    justify-content: space-around;
+    width: 95%;
+    margin: auto;
+}
+.week-item1{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/WhatsApp\ Image\ 2026-02-06\ at\ 7.08.10\ PM.jpeg);
+    background-size: cover;
+    position: relative;
+    perspective: 900px;
+}
+.week-item1::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    transition: all 1s linear;
+}
+.week-item1:hover:after{
+    transform: rotatey(0);
+}
+.week-item1 .week-overlay1{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translateY(10px);
+}
+.week-item1:hover .week-overlay1{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}
+.week-overlay1 .i2{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.week-overlay1 .i3{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-overlay1 .i4{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-parent2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*/////////////////////////////////////////////////////////////*/
+.week-item2{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/WhatsApp\ Image\ 2026-05-29\ at\ 3.04.47\ PM.jpeg);
+    background-size: cover;
+    position: relative;
+    perspective: 900px;
+}
+.week-item2::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    transition: all 1s linear;
+}
+.week-item2:hover:after{
+    transform: rotatey(0);
+}
+.week-item2 .week-overlay2{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translateY(10px);
+}
+.week-item2:hover .week-overlay2{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}
+.week-overlay2 .i5{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.week-overlay2 .i6{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-overlay2 .i7{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-parent3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*/////////////////////////////////////////////////////////////*/
+.week-item4{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/555555.png);
+    background-size: cover;
+    position: relative;
+    perspective: 900px;
+}
+.week-item4::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    transition: all 1s linear;
+}
+.week-item4:hover:after{
+    transform: rotatey(0);
+}
+.week-item4 .week-overlay4{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translateY(10px);
+}
+.week-item4:hover .week-overlay4{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}
+.week-overlay4 .i11{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.week-overlay4 .i12{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-overlay4 .i13{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-parent5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*/////////////////////////////////////////////////////////////*/
+.week-item3{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/777777777777.jpeg);
+    background-size: cover;
+    position: relative;
+    perspective: 900px;
+}
+.week-item3::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+    transition: all 1s linear;
+}
+.week-item3:hover:after{
+    transform: rotatey(0);
+}
+.week-item3 .week-overlay3{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translateY(10px);
+}
+.week-item3:hover .week-overlay3{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+}
+.week-overlay3 .i8{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.week-overlay3 .i9{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-overlay3 .i10{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.week-parent4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*/////////////////////////////////////////////////////////////*/
+.week-parent1 span{
+  text-decoration: line-through;
+  padding-left: 10px;  
+}
+.week-parent1 a:hover{
+    color: red;
+}
+/*//////////////////////////////////////////////////////////////////*/
+.at{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(120, 255, 255);
+    margin-top: 100px;
+}
+.at h2{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 50px;
+}
+.at .p1{
+    color: rgb(85, 80, 80);
+    padding-left: 470px;
+    width: 80%;
+    padding-top: 20px;
+    font-size: 25px;
+}
+.at-img{
+    width: 80px;
+    height: 80px;
+    background-image: url(../img/WhatsApp\ Image\ 2026-02-06\ at\ 7.08.10\ PM.jpeg);
+    background-size: cover;
+    border-radius: 50%;
+    margin: 450px;
+    margin-top: 50px;
+}
+.at .p2{
+    margin-top: -500px;
+    margin-left: 550px;
+    font-size: 19px;
+}
+.at .p3{
+    margin-left: 550px;
+    font-size: 19px;
+    color: rgb(85, 80, 80);
+}
+/*/////////////////////////////////////////////////*/
+.you h2{
+    margin-top: 100px;
+    text-align: center;
+    font-size: 40px;
+}
+/*//////////////////////////////////////////////////////////////////////*/
+.you-parent1{
+    display: flex;
+    justify-content: space-around;
+    width: 95%;
+    margin: auto;
+}
+.you-item1{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/WhatsApp\ Image\ 2026-05-29\ at\ 3.04.47\ PM.jpeg);
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.you-item1::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: translateY(-100%);
+    backface-visibility: hidden;
+    /*transform-style: preserve-3d;*/
+    transition: all 1s linear;
+}
+.you-item1:hover:after{
+    transform: translateY(0);
+}
+.you-item1 .you-overlay1{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translatey(10px);
+}
+.you-item1:hover .you-overlay1{
+    opacity: 1;
+    visibility: visible;
+    transform: translatey(0px);
+}
+.you-overlay1 .i2{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.you-overlay1 .i3{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-overlay1 .i4{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-parent2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*/////////////////////////////////////////////////////////////*/
+.you-parent1 span{
+  text-decoration: line-through;
+  padding-left: 10px;  
+}
+.you-parent1 a:hover{
+    color: red;
+}
+/*////////////////////////////////////////////////////////////////////*/
+.you-item2{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/777777777777.jpeg);
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.you-item2::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: translateY(-100%);
+    backface-visibility: hidden;
+    transition: all 1s linear;
+}
+.you-item2:hover:after{
+    transform: translateY(0);
+}
+.you-item2 .you-overlay2{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translatey(10px);
+}
+.you-item2:hover .you-overlay2{
+    opacity: 1;
+    visibility: visible;
+    transform: translatey(0px);
+}
+.you-overlay2 .i5{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.you-overlay2 .i6{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-overlay2 .i7{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-parent3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*///////////////////////////////////////////*/
+.you-item3{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/WhatsApp\ Image\ 2026-02-06\ at\ 7.08.10\ PM.jpeg);
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.you-item3::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: translateY(-100%);
+    backface-visibility: hidden;
+    transition: all 1s linear;
+}
+.you-item3:hover:after{
+    transform: translateY(0);
+}
+.you-item3 .you-overlay3{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translatey(10px);
+}
+.you-item3:hover .you-overlay3{
+    opacity: 1;
+    visibility: visible;
+    transform: translatey(0px);
+}
+.you-overlay3 .i8{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.you-overlay3 .i9{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-overlay3 .i10{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-parent4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*/////////////////////////////////////////*/
+.you-item4{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/555555.png);
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+.you-item4::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/102\ \(2\).jpeg);
+    background-size: cover;
+    transform: translateY(-100%);
+    backface-visibility: hidden;
+    transition: all 1s linear;
+}
+.you-item4:hover:after{
+    transform: translateY(0);
+}
+.you-item4 .you-overlay4{
+    position: absolute;
+    width: 80%;
+    height: 50px;
+    background-color: white;
+    bottom: 20px;
+    left: 10%;
+    z-index: 400;
+    opacity: 0;
+    visibility: hidden;
+    transition: 1s linear;
+    transform: translatey(10px);
+}
+.you-item4:hover .you-overlay4{
+    opacity: 1;
+    visibility: visible;
+    transform: translatey(0px);
+}
+.you-overlay4 .i11{
+    font-size: 30px;
+    margin-left: 15px;
+    margin-top: 10px;
+    width: 30%;
+}
+.you-overlay4 .i12{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-overlay4 .i13{
+    font-size: 30px;
+    width: 30%;
+    margin-top: 10px;
+}
+.you-parent5{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+/*/////////////////////////////////////////*/
+.tips-parent1{
+    width: 100%;
+    height: 750px;
+    background-color: rgb(39, 190, 190);
+    margin-top: 30px;
+}
+.tips-parent1 h2{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 30px;
+}
+.tips-parent2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+/*////////////////////////////////////////////////////////////////*/
+.tips-item1{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/WhatsApp\ Image\ 2026-05-29\ at\ 3.04.47\ PM.jpeg);
+    background-size: cover;
+    position: relative;
+}
+.tips-item1::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/WhatsApp\ Image\ 2026-05-29\ at\ 3.04.47\ PM.jpeg);
+    background-size: cover;
+    transition: 2s;
+    transform: scale(1);
+}
+.tips-item1:hover::after{
+    transform: scale(1.1);
+}
+.tips-parent3 .p1{
+    color: rgb(80, 69, 69);
+    font-size: 19px;
+    padding-top: 25px;
+}
+.tips-parent3 h3{
+    padding-top: 10px;
+    font-size: 20px;
+    width: 300px;
+}
+.tips-parent3:hover h3{
+    color: red;
+}
+.tips-parent3 .p2{
+    width: 300px;
+    color: rgb(80, 69, 69);
+    padding-top: 10px;
+    font-size: 19px;
+}
+.tips-parent3 h4{
+    padding-top: 10px;
+    font-size: 25px;
+    text-decoration: underline;
+}
+.tips-parent3 h4:hover{
+    letter-spacing: 2px;
+}
+/*/////////////////////////////////////////////////////////////////////*/
+.tips-item2{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/WhatsApp\ Image\ 2026-02-06\ at\ 7.08.10\ PM.jpeg);
+    background-size: cover;
+    position: relative;
+}
+.tips-item2::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/WhatsApp\ Image\ 2026-02-06\ at\ 7.08.10\ PM.jpeg);
+    background-size: cover;
+    transition: 2s;
+    transform: scale(1);
+}
+.tips-item2:hover::after{
+    transform: scale(1.1);
+}
+.tips-parent4 .p1{
+    color: rgb(80, 69, 69);
+    font-size: 19px;
+    padding-top: 25px;
+}
+.tips-parent4 h3{
+    padding-top: 10px;
+    font-size: 20px;
+    width: 300px;
+}
+.tips-parent4:hover h3{
+    color: red;
+}
+.tips-parent4 .p2{
+    width: 300px;
+    color: rgb(80, 69, 69);
+    padding-top: 10px;
+    font-size: 19px;
+}
+.tips-parent4 h4{
+    padding-top: 10px;
+    font-size: 25px;
+    text-decoration: underline;
+}
+.tips-parent4 h4:hover{
+    letter-spacing: 2px;
+}
+/*/////////////////////////////////////////////////////////////*/
+.tips-item3{
+    width: 300px;
+    height: 400px;
+    background-image: url(../img/777777777777.jpeg);
+    background-size: cover;
+    position: relative;
+}
+.tips-item3::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/777777777777.jpeg);
+    background-size: cover;
+    transition: 2s;
+    transform: scale(1);
+}
+.tips-item3:hover::after{
+    transform: scale(1.1);
+}
+.tips-parent5 .p1{
+    color: rgb(80, 69, 69);
+    font-size: 19px;
+    padding-top: 25px;
+}
+.tips-parent5 h3{
+    padding-top: 10px;
+    font-size: 20px;
+    width: 300px;
+}
+.tips-parent5:hover h3{
+    color: red;
+}
+.tips-parent5 .p2{
+    width: 300px;
+    color: rgb(80, 69, 69);
+    padding-top: 10px;
+    font-size: 19px;
+}
+.tips-parent5 h4{
+    padding-top: 10px;
+    font-size: 25px;
+    text-decoration: underline;
+}
+.tips-parent5 h4:hover{
+    letter-spacing: 2px;
+}
+.fast .i20{
+    padding: 100px 200px;
+    font-size: 50px;
+    color: gray;
+}
+.fast .i20:hover{
+    color: black;
+}
+.fast .p1{
+    font-size: 21px;
+    margin: -85px 160px;
+}
+.fast .p2{
+    padding: 90px 160px;
+    color: grey;
+}
+.fast .i21{
+    margin: -200px 500px;
+    font-size: 50px;
+    color: gray;
+}
+.fast .i21:hover{
+    color: black;
+}
+.fast .p3{
+    margin: -140px 480px;
+    font-size: 19px;
+}
+.fast .p4{
+    padding: 150px 480px;
+    color: grey;
+}
+.fast .i22{
+    font-size: 50px;
+    color: gray;
+    margin: -255px 800px;
+}
+.fast .i22:hover{
+    color: black;
+}
+.fast .p5{
+    font-size: 19px;
+    margin: -200px 750px;
+    width: 200px;
+}
+.fast .p6{
+    margin: 210px 760px;
+    width: 200px;
+    color: grey;
+}
+.fast .i23{
+    font-size: 50px;
+    color: gray;
+    margin: -305px 1040px;
+}
+.fast .i23:hover{
+    color: black;
+}
+.fast .p7{
+    font-size: 19px;
+    margin: -250 1000px;
+    width: 300px;
+}
+/*////////////////////////////////////////////////////////////////////////*/
+.get-parent1{
+    width: 100%;
+    height: 600px;
+    background-color: black;
+    margin-top: 300px;
+}
+.get-parent1 .h1{
+    color: white;
+    padding: 30px 100px;
+}
+.get-parent1 .p1{
+    color: white;
+    margin: -15px 100px;
+}
+.get-parent1 input{
+    margin: -20px 500px;
+    font-size: 20px;
+}
+.get-parent1 .parent2{
+    width: 100px;
+    height: 25px;
+    background-color: red;
+    margin: -20px 755px;
+
+}
+.get-parent1 .parent2 h3{
+    color: white;
+    text-align: center;
+}
+.get-parent1 .parent2:hover h3{
+    transform: scale(1.1);
+}
+.get-parent1 .i30{
+    color: grey;
+    font-size: 25px;
+    padding-left: 1000px;
+}
+.get-parent1 .i30:hover{
+    color: white;
+}
+.get-parent1 .i31{
+    color: grey;
+    font-size: 25px;
+    padding-left: 1050px;
+    margin-top: -24px;
+}
+.get-parent1 .i31:hover{
+    color: white;
+}
+.get-parent1 .line1{
+    width: 1100px;
+    border: 1px solid grey;
+    margin: 15px 100px;
+}
+.get-parent1 .home{
+    width: 60px;
+    height: 60px;
+    background-color: red;
+    border-radius: 50%;
+    margin: 40px 100px;
+}
+.get-parent1 .home .i40{
+    color: white;
+    font-size: 40px;
+    margin: 10px 8px;
+}
+.get-parent1 .h2{
+    color: white;
+    font-size: 35px;
+    margin: -90 160px;
+}
+.get-parent1 .h3{
+    color: white;
+    padding: 60px 400px;
+} 
+.get-parent1 .p2{
+    color: grey;
+    padding-left: 400px;
+    margin-top: -40px;
+}
+.get-parent1 .p2:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p3{
+    color: grey;
+    padding-left: 400px;
+    padding-top: 10px;
+}
+.get-parent1 .p3:hover , .p4:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p4{
+    color: grey;
+    padding-left: 400px;
+    padding-top: 10px;
+}
+.get-parent1 .p5{
+    color: grey;
+    padding: 10px 400px;
+}
+.get-parent1 .p5:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p6{
+    color: grey;
+    padding: 7px 400px;
+}
+.get-parent1 .p6:hover{
+    text-decoration: underline;
+}
+.get-parent1 .h4{
+    color: white;
+    padding-left: 600px;
+    margin-top: -188px;
+}
+.get-parent1 .p7{
+    color: grey;
+    padding-left: 600px;
+    padding-top: 30px;
+}
+.get-parent1 .p7:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p8{
+    color: grey;
+    padding-left: 600px;
+    padding-top: 10px;
+}
+.get-parent1 .p8:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p9{
+    color: grey;
+    padding-left: 600px;
+    padding-top: 10px;
+}
+.get-parent1 .p9:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p10{
+    color: grey;
+    padding-left: 600px;
+    padding-top: 10px;
+}
+.get-parent1 .p10:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p11{
+    color: grey;
+    padding-left: 600px;
+    padding-top: 10px;
+}
+.get-parent1 .p11:hover{
+    text-decoration: underline;
+}
+.get-parent1 .h5{
+    color: white;
+    padding-left: 800px;
+    margin-top: -180px;
+}
+.get-parent1 .p12{
+    color: grey;
+    padding-left: 800px;
+    padding-top: 30px;
+}
+.get-parent1 .p12:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p13{
+    color: grey;
+    padding-left: 800px;
+    padding-top: 10px;
+}
+.get-parent1 .p13:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p14{
+    color: grey;
+    padding-left: 800px;
+    padding-top: 10px;
+}
+.get-parent1 .p14:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p15{
+    color: grey;
+    padding-left: 800px;
+    padding-top: 10px;
+}
+.get-parent1 .p15:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p16{
+    color: grey;
+    padding-left: 800px;
+    padding-top: 10px;
+}
+.get-parent1 .p16:hover{
+    text-decoration: underline;
+}
+.get-parent1 .h6{
+    color: white;
+    padding-left: 1000px;
+    margin-top: -180px;
+}
+.get-parent1 .p17{
+    color: gray;
+    padding-left: 1000px;
+    padding-top: 30px;
+}
+.get-parent1 .p17:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p18{
+    color: gray;
+    padding-left: 1000px;
+    padding-top: 10px;
+}
+.get-parent1 .p18:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p19{
+    color: gray;
+    padding-left: 1000px;
+    padding-top: 10px;
+}
+.get-parent1 .p19:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p20{
+    color: gray;
+    padding-left: 1000px;
+    padding-top: 10px;
+}
+.get-parent1 .p20:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p21{
+    color: gray;
+    padding-left: 1000px;
+    padding-top: 10px;
+}
+.get-parent1 .p21:hover{
+    text-decoration: underline;
+}
+.get-parent1 .p22{
+    color: gray;
+    padding-left: 1000px;
+    padding-top: 5px;
+}
+.get-parent1 .p22:hover{
+    text-decoration: underline;
+}
+.get-parent1 .line2{
+    width: 1100px;
+    border: 1px solid grey;
+    margin-top: 130px;
+    margin-left: 100px;
+}
+.get-parent1 .p23{
+    color: grey;
+    text-align: center;
+    margin-top: 30pxُ;
+}
